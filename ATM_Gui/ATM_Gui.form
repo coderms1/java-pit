@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="ATM_Gui">
+  <grid id="27dc6" binding="mainPanel" layout-manager="GridLayoutManager" row-count="8" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="20" y="20" width="845" height="582"/>
+    </constraints>
+    <properties>
+      <background color="-3938863"/>
+    </properties>
+    <border type="bevel-raised" title="Welcome to the STCC Credit Union ATM Machine" title-justification="2" title-position="1">
+      <font name="Source Code Pro" size="13" style="3"/>
+      <title-color color="-16777216"/>
+    </border>
+    <children>
+      <component id="7aeff" class="javax.swing.JLabel" binding="nameLabel">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Lucida Sans Typewriter" size="20" style="1"/>
+          <foreground color="-14144722"/>
+          <horizontalAlignment value="2"/>
+          <horizontalTextPosition value="2"/>
+          <text value="🆔 Owner:"/>
+        </properties>
+      </component>
+      <component id="4e656" class="javax.swing.JLabel" binding="numberLabel">
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Lucida Sans Typewriter" size="20" style="1"/>
+          <foreground color="-14144722"/>
+          <text value="🔢 Account #:"/>
+        </properties>
+      </component>
+      <component id="e5191" class="javax.swing.JButton" binding="withdrawButton">
+        <constraints>
+          <grid row="5" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Lucida Sans Typewriter" size="20"/>
+          <text value="WITHDRAW"/>
+        </properties>
+      </component>
+      <component id="802c3" class="javax.swing.JButton" binding="exitButton">
+        <constraints>
+          <grid row="7" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Lucida Sans Typewriter" size="20"/>
+          <text value="EXIT"/>
+        </properties>
+      </component>
+      <component id="3c2b9" class="javax.swing.JButton" binding="depositButton">
+        <constraints>
+          <grid row="4" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Lucida Sans Typewriter" size="20"/>
+          <text value="DEPOSIT"/>
+        </properties>
+      </component>
+      <component id="a4539" class="javax.swing.JLabel" binding="amountFieldLabel">
+        <constraints>
+          <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Lucida Sans Typewriter" size="20" style="1"/>
+          <foreground color="-14144722"/>
+          <horizontalAlignment value="2"/>
+          <text value="➡️ Enter Amount: $"/>
+        </properties>
+      </component>
+      <component id="19f94" class="javax.swing.JTextField" binding="amountField">
+        <constraints>
+          <grid row="3" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false">
+            <minimum-size width="600" height="35"/>
+            <preferred-size width="600" height="35"/>
+            <maximum-size width="600" height="35"/>
+          </grid>
+        </constraints>
+        <properties>
+          <background color="-14408151"/>
+          <font name="Lucida Sans Typewriter" size="20"/>
+          <foreground color="-394241"/>
+          <horizontalAlignment value="2"/>
+          <text value=""/>
+        </properties>
+      </component>
+      <component id="d165b" class="javax.swing.JLabel" binding="balanceLabel">
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Lucida Sans Typewriter" size="20" style="1"/>
+          <foreground color="-14144722"/>
+          <text value="💰 Current Balance:"/>
+        </properties>
+      </component>
+      <component id="de449" class="javax.swing.JLabel" binding="statusLabel">
+        <constraints>
+          <grid row="6" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Lucida Sans Typewriter" size="20" style="1"/>
+          <foreground color="-14144722"/>
+          <horizontalAlignment value="0"/>
+          <horizontalTextPosition value="2"/>
+          <text value=" ℹ️ Please Enter Amount and Select an Option ℹ️"/>
+        </properties>
+      </component>
+    </children>
+  </grid>
+</form>

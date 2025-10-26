@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="VPet_Gui">
+  <grid id="27dc6" binding="mainPanel" layout-manager="GridLayoutManager" row-count="9" column-count="3" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="20" y="20" width="781" height="660"/>
+    </constraints>
+    <properties>
+      <background color="-1179747"/>
+      <font size="20"/>
+      <foreground color="-1"/>
+    </properties>
+    <border type="none"/>
+    <children>
+      <component id="2a796" class="javax.swing.JLabel" binding="happinessLabel">
+        <constraints>
+          <grid row="3" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="4" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Arial Black" size="36" style="1"/>
+          <foreground color="-16755901"/>
+          <horizontalAlignment value="4"/>
+          <horizontalTextPosition value="0"/>
+          <text value="🎉 Happiness: 50 "/>
+        </properties>
+      </component>
+      <component id="941ab" class="javax.swing.JLabel" binding="nameLabel">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <enabled value="true"/>
+          <font size="48" style="1"/>
+          <foreground color="-15721920"/>
+          <text value="Name: Default"/>
+        </properties>
+      </component>
+      <component id="6e150" class="javax.swing.JButton" binding="feedButton">
+        <constraints>
+          <grid row="7" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-15059655"/>
+          <font name="Courier New" size="30" style="1"/>
+          <foreground color="-9013761"/>
+          <text value="Feed 🍴🍔 "/>
+        </properties>
+      </component>
+      <component id="b082d" class="javax.swing.JButton" binding="sleepButton">
+        <constraints>
+          <grid row="8" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-15059655"/>
+          <font name="Courier New" size="30" style="1"/>
+          <foreground color="-758529"/>
+          <text value="Sleep 🛏️💤"/>
+        </properties>
+      </component>
+      <component id="b687b" class="javax.swing.JButton" binding="playButton">
+        <constraints>
+          <grid row="6" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-15059655"/>
+          <font name="Courier New" size="30" style="1"/>
+          <foreground color="-11141284"/>
+          <hideActionText value="false"/>
+          <text value="Play 🕺💃"/>
+        </properties>
+      </component>
+      <component id="3b60b" class="javax.swing.JLabel" binding="petImageLabel">
+        <constraints>
+          <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false">
+            <preferred-size width="200" height="200"/>
+          </grid>
+        </constraints>
+        <properties>
+          <font size="20"/>
+          <foreground color="-15721920"/>
+          <text value=""/>
+        </properties>
+      </component>
+      <component id="a48d0" class="javax.swing.JLabel" binding="statusImageLabel">
+        <constraints>
+          <grid row="4" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="1" use-parent-layout="false">
+            <preferred-size width="50" height="50"/>
+          </grid>
+        </constraints>
+        <properties>
+          <text value="&quot;&quot;"/>
+        </properties>
+      </component>
+      <component id="ff657" class="javax.swing.JLabel" binding="healthLabel">
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Arial Black" size="36" style="1"/>
+          <foreground color="-2228221"/>
+          <horizontalTextPosition value="0"/>
+          <text value="❣️Health: 50 "/>
+        </properties>
+      </component>
+      <component id="a13a6" class="javax.swing.JLabel" binding="energyLabel">
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Arial Black" size="36" style="1"/>
+          <foreground color="-16772410"/>
+          <horizontalTextPosition value="0"/>
+          <text value=" ⚡⚡ Energy: 50"/>
+        </properties>
+      </component>
+    </children>
+  </grid>
+</form>
